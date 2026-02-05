@@ -1,0 +1,19 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Zone A", "risk": "low" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-74.10, 4.60],
+          [-74.05, 4.60],
+          [-74.05, 4.65],
+          [-74.10, 4.65],
+          [-74.10, 4.60]
+        ]]
+      }
+    }
+  ]
+}
